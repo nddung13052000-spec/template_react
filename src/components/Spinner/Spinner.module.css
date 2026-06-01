@@ -1,0 +1,20 @@
+--animate-spin: spin 1s linear infinite;
+
+spinner {
+  width: var(--spinner-width, 36px);
+  height: var(--spinner-height, 36px);
+  border: var(--spinner-stroke, 4px) solid var(--color-border-disabled);
+  border-top-color: var(--red-major);
+  border-radius: 100vw;
+  animation: var(--animate-spin);
+  &[data-size="xs"] {
+    --spinner-width: 16px;
+    --spinner-height: 16px;
+    --spinner-stroke: 2px;
+  }
+  &[data-size="sm"] {
+    --spinner-width: 24px;
+    --spinner-height: 24px;
+    --spinner-stroke: 3px;
+  }
+}

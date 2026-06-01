@@ -1,0 +1,145 @@
+.page {
+  max-width: 420px;
+  margin: 0 auto;
+  min-height: 100svh;
+  padding: 1rem;
+  box-sizing: border-box;
+  color: #3f3f46;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.tabs {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-bottom: 0.75rem;
+}
+
+.tabButton {
+  border: none;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  color: #a1a1aa;
+  font-size: 0.95rem;
+  font-weight: 600;
+  padding: 0.15rem 0;
+  cursor: pointer;
+}
+
+.tabButtonActive {
+  color: #3f3f46;
+  border-bottom-color: #3f3f46;
+}
+
+.backButton {
+  border: 1px solid #d4d4d8;
+  border-radius: 8px;
+  padding: 0.3rem 0.55rem;
+  background: #fff;
+  color: #3f3f46;
+  text-decoration: none;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.title {
+  margin: 0;
+  font-size: 1.35rem;
+  color: #27272a;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.loading {
+  min-height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #e4e4e7;
+  border-radius: 8px;
+  background: #fff;
+  color: #71717a;
+  font-weight: 500;
+}
+
+.group {
+  border: 1px solid #e4e4e7;
+  border-radius: 8px;
+  background: #fff;
+  padding: 0.65rem;
+}
+
+.groupTitle {
+  margin: 0 0 0.5rem;
+  font-size: 1.1rem;
+  color: #3f3f46;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #efeff1;
+  border-radius: 6px;
+  min-height: 42px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 40px;
+  padding: 0 0.5rem;
+  border-bottom: 1px solid #efeff1;
+  background: #fff;
+  color: #52525b;
+  font-weight: 600;
+}
+
+.item:last-child {
+  border-bottom: none;
+}
+
+.dragHandle {
+  border: none;
+  background: transparent;
+  color: #a1a1aa;
+  font-size: 0.95rem;
+  cursor: grab;
+  line-height: 1;
+  padding: 0;
+}
+
+.dragHandle:active {
+  cursor: grabbing;
+}
+
+.submitButton {
+  width: 100%;
+  margin-top: 1rem;
+  border: none;
+  border-radius: 10px;
+  height: 40px;
+  background: #4f46e5;
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.submitButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

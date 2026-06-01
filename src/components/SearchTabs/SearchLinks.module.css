@@ -1,0 +1,22 @@
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  width: 100%;
+  border-bottom: 1px solid #e14b4b;
+}
+
+.link {
+  border-bottom: 2px solid transparent;
+  color: #a1a1aa;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+  padding: 0.15rem 0;
+  margin-bottom: -1px;
+}
+
+.linkActive {
+  color: #3f3f46;
+  border-bottom-color: #3f3f46;
+}

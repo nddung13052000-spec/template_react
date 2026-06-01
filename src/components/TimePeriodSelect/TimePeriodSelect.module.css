@@ -1,0 +1,54 @@
+.container {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 70;
+  padding: 10px 16px;
+  border-top: 1px solid #e5e7eb;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(10px);
+}
+
+/* .inner {
+  width: min(720px, 100%);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+} */
+
+.title {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 700;
+  color: #4b5563;
+  white-space: nowrap;
+}
+
+.selectRoot {
+  width: 100%;
+}
+
+.selectTrigger {
+  min-height: 44px;
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+.selectContent {
+  max-height: 260px;
+  background: #ffffff;
+}
+
+.selectItem {
+  min-height: 40px;
+  font-size: 14px;
+}
+
+@media (max-width: 640px) {
+  .inner {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
